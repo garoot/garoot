@@ -1,8 +1,6 @@
-I build production-grade software and AI systems, focusing on correctness, scalability, and pragmatic architectural decisions.
-My work spans full-stack applications, backend services, and AI-powered features integrated into real products.
-Most of my work is private or early-stage, but selected public projects demonstrate how I think about systems, not just how I code.
-
-
+I build AI systems and backend software designed to work reliably in real-world use.
+My work focuses on retrieval pipelines, structured workflows, and APIs that make AI behavior more controlled and predictable.
+Most projects here are selected examples showing how I design and structure systems.
 
 ### Tech Stack
 
