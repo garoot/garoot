@@ -1,6 +1,8 @@
-I build AI systems and backend software designed to work reliably in real-world use.
-My work focuses on retrieval pipelines, structured workflows, and APIs that make AI behavior more controlled and predictable.
-Most projects here are selected examples showing how I design and structure systems.
+I build production AI systems and backend software designed to work reliably in real-world use.
+My work focuses on agentic workflows, retrieval pipelines, LLM orchestration, and APIs that make AI behavior more controlled, observable, and predictable.
+The projects here show how I design and structure reliable AI and backend systems.
+
+### Tech Stack
 
 ### Tech Stack
 
